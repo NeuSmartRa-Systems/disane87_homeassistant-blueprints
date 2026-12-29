@@ -1,5 +1,8 @@
 # 🏠 Home Assistant Blueprints — disane edition
 
+>Dieses Fork bewirkt, dass optionale Entitäten auch wirklich als optional behandelt werden.
+
+
 > Eine Sammlung von Home-Assistant-Blueprints, die ich in meinem eigenen Smarthome produktiv einsetze. Alle Blueprints sind defensiv gebaut (Fenster auf → AC aus, niemand zuhause → AC aus, Sensor fällt aus → keine Schaltfehler) und über den HA-eigenen Import-Button mit einem Klick einsatzbereit.
 
 Nichts hier ist „mal eben zusammengeklickt". Jeder Blueprint hat einen konkreten Anwendungsfall, läuft bei mir im Alltag und ist über mehrere Iterationen optimiert worden, weil Dinge eben am Anfang nie auf Anhieb so funktionieren wie man sich das vorstellt. 😄
