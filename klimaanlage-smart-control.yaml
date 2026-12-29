@@ -606,7 +606,7 @@ blueprint:
           selector:
             number:
               min: 16.0
-              max: 26.0
+              max: 35.0
               step: 0.5
               unit_of_measurement: °C
               mode: slider
