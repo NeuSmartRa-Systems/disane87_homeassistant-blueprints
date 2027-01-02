@@ -2,7 +2,7 @@
 
 > Entfeuchtet einen Raum gezielt, indem die Klimaanlage abwechselnd kühlt und heizt (Heat-Cool-Zyklus). Effektiver als reine Dehumidify-Modi vieler Geräte, weil die Klima dabei tatsächlich Wasser aus der Luft kondensieren lässt.
 
-[![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FDisane87%2Fhomeassistant-blueprints%2Fblob%2Fmain%2Fsmart-dehumidify.yaml)
+[![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https://github.com/NeuSmartRa-Systems/disane87_homeassistant-blueprints%2Fblob%2Fmain%2Fsmart-dehumidify.yaml)
 
 ## 🧐 Worum geht's?
 
