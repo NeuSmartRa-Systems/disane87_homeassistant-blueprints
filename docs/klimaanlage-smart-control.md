@@ -2,7 +2,7 @@
 
 > Vollautomatische Steuerung einer Split-Klimaanlage — Heizen **und** Kühlen, mit Fenster-, Anwesenheits- und Raumpräsenz-Logik, Urlaubsmodus, adaptivem Cooling-Target, Mindest-Cycle-Schutz und optionaler Fußbodenheizungs-Koordination. Das ist der Blueprint, den ich bei mir im Büro produktiv laufen habe.
 
-[![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FDisane87%2Fhomeassistant-blueprints%2Fblob%2Fmain%2Fklimaanlage-smart-control.yaml)
+[![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https://github.com/NeuSmartRa-Systems/disane87_homeassistant-blueprints%2Fblob%2Fmain%2Fklimaanlage-smart-control.yaml)
 
 ## 🧐 Wann brauche ich das?
 
